@@ -31,6 +31,45 @@
 
 ---
 
+### ✨ Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/haarikaalla/VeloxTrade">VeloxTrade</a></h3>
+<p>Real-time market simulation with price-time order matching, partial fills, and a live trading dashboard.</p>
+<p><img src="https://img.shields.io/badge/Spring%20Boot-C9E4DE?style=flat-square&logoColor=333333" alt="Spring Boot"/>
+<img src="https://img.shields.io/badge/Angular-F2C6DE?style=flat-square&logoColor=333333" alt="Angular"/>
+<img src="https://img.shields.io/badge/PostgreSQL-C6DEF1?style=flat-square&logoColor=333333" alt="PostgreSQL"/></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/haarikaalla/indic-tokenizer-decoding">Indic Generation</a></h3>
+<p>Tokenization, Transformer generation, and decoding for four Indic languages, served through FastAPI.</p>
+<p><img src="https://img.shields.io/badge/PyTorch-F6C6D9?style=flat-square&logoColor=333333" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/FastAPI-C9E4DE?style=flat-square&logoColor=333333" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Docker-C6DEF1?style=flat-square&logoColor=333333" alt="Docker"/></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/haarikaalla/knowledge-graph-incident-investigator">Threat Graph RAG</a></h3>
+<p>Local incident investigation combining a MITRE ATT&CK knowledge graph, retrieval, and specialist agents.</p>
+<p><img src="https://img.shields.io/badge/Ollama-D4F0DC?style=flat-square&logoColor=333333" alt="Ollama"/>
+<img src="https://img.shields.io/badge/NetworkX-DBCDF0?style=flat-square&logoColor=333333" alt="NetworkX"/>
+<img src="https://img.shields.io/badge/RAG-FAEDCB?style=flat-square&logoColor=333333" alt="RAG"/></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/haarikaalla/MigrationGuard">MigrationGuard</a></h3>
+<p>PostgreSQL migration checks combining SQL analysis, shadow-database replay, and policy-based pull-request gates.</p>
+<p><img src="https://img.shields.io/badge/Python-C9E4DE?style=flat-square&logoColor=333333" alt="Python"/>
+<img src="https://img.shields.io/badge/PostgreSQL-C6DEF1?style=flat-square&logoColor=333333" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/CI%2FCD-FAEDCB?style=flat-square&logoColor=333333" alt="CI/CD"/></p>
+</td>
+</tr>
+</table>
+
+---
+
 ### 🛠️ Tech Stack
 
 **Languages**
@@ -47,6 +86,7 @@
 
 **Frontend Frameworks**
 <p>
+<img src="https://img.shields.io/badge/Angular-F2C6DE?style=flat-square&logo=angular&logoColor=333333" alt="Angular"/>
 <img src="https://img.shields.io/badge/React.js-FBE4E4?style=flat-square&logo=react&logoColor=333333"/>
 <img src="https://img.shields.io/badge/Next.js-F6DFEB?style=flat-square&logo=nextdotjs&logoColor=333333"/>
 <img src="https://img.shields.io/badge/Vue.js-D4F0DC?style=flat-square&logo=vuedotjs&logoColor=333333"/>
@@ -56,6 +96,7 @@
 
 **Backend Frameworks**
 <p>
+<img src="https://img.shields.io/badge/Spring%20Boot-C9E4DE?style=flat-square&logo=springboot&logoColor=333333" alt="Spring Boot"/>
 <img src="https://img.shields.io/badge/FastAPI-C9E4DE?style=flat-square&logo=fastapi&logoColor=333333"/>
 <img src="https://img.shields.io/badge/Flask-FAEDCB?style=flat-square&logo=flask&logoColor=333333"/>
 <img src="https://img.shields.io/badge/Django-C9E4DE?style=flat-square&logo=django&logoColor=333333"/>
@@ -171,7 +212,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=haarikaalla&show_icons=true&theme=cobalt2&count_private=true&hide_border=true&bg_color=00000000" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=haarikaalla&show_icons=true&hide_rank=true&theme=cobalt2&count_private=true&hide_border=true&bg_color=00000000" height="165"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=haarikaalla&theme=pastel&hide_border=true&background=00000000" height="165"/>
 </p>
 
@@ -187,3 +228,4 @@
 <a href="https://scholar.google.com/citations?user=0CydJbcAAAAJ&hl=en" target="_blank"><img src="https://img.shields.io/badge/Google%20Scholar-AEE1F9?style=for-the-badge&logo=googlescholar&logoColor=333333" /></a>
 
 </div>
+
