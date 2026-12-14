@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/lavender-editorial/header.svg" width="100%" alt="Hi, I’m Haarika Alla. Building software, exploring ideas, and turning complex problems into practical solutions." />
+<img src="assets/lavender-editorial/header.svg" width="100%" alt="Hi, I’m Haarika Alla. Building thoughtful software and practical solutions." />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=B39DDB&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer;Full-Stack+Software+Engineer;MLOps+%7C+LLMOps+Engineer;Cloud+%26+Backend+Developer;Building+End-to-End+AI+Products" alt="Typing SVG" />
 
