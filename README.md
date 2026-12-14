@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Haarika Alla👋
+<img src="assets/lavender-editorial/header.svg" width="100%" alt="Hi, I’m Haarika Alla. Building software, exploring ideas, and turning complex problems into practical solutions." />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=B39DDB&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer;Full-Stack+Software+Engineer;MLOps+%7C+LLMOps+Engineer;Cloud+%26+Backend+Developer;Building+End-to-End+AI+Products" alt="Typing SVG" />
 
@@ -35,36 +35,12 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/haarikaalla/VeloxTrade">VeloxTrade</a></h3>
-<p>Real-time market simulation with price-time order matching, partial fills, and a live trading dashboard.</p>
-<p><img src="https://img.shields.io/badge/Spring%20Boot-C9E4DE?style=flat-square&logoColor=333333" alt="Spring Boot"/>
-<img src="https://img.shields.io/badge/Angular-F2C6DE?style=flat-square&logoColor=333333" alt="Angular"/>
-<img src="https://img.shields.io/badge/PostgreSQL-C6DEF1?style=flat-square&logoColor=333333" alt="PostgreSQL"/></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/haarikaalla/indic-tokenizer-decoding">Indic Generation</a></h3>
-<p>Tokenization, Transformer generation, and decoding for four Indic languages, served through FastAPI.</p>
-<p><img src="https://img.shields.io/badge/PyTorch-F6C6D9?style=flat-square&logoColor=333333" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/FastAPI-C9E4DE?style=flat-square&logoColor=333333" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/Docker-C6DEF1?style=flat-square&logoColor=333333" alt="Docker"/></p>
-</td>
+<td width="50%" valign="top"><a href="https://github.com/haarikaalla/VeloxTrade"><img src="assets/lavender-editorial/veloxtrade.svg" width="100%" alt="VeloxTrade: Price-time order matching and partial fills, connected to a live trading dashboard. Stack: C++, Spring Boot, Angular" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/haarikaalla/indic-tokenizer-decoding"><img src="assets/lavender-editorial/indic-generation.svg" width="100%" alt="Indic Generation: Tokenization, Transformer generation, and decoding for four Indic languages. Stack: PyTorch, FastAPI, Docker" /></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/haarikaalla/knowledge-graph-incident-investigator">Threat Graph RAG</a></h3>
-<p>Local incident investigation combining a MITRE ATT&CK knowledge graph, retrieval, and specialist agents.</p>
-<p><img src="https://img.shields.io/badge/Ollama-D4F0DC?style=flat-square&logoColor=333333" alt="Ollama"/>
-<img src="https://img.shields.io/badge/NetworkX-DBCDF0?style=flat-square&logoColor=333333" alt="NetworkX"/>
-<img src="https://img.shields.io/badge/RAG-FAEDCB?style=flat-square&logoColor=333333" alt="RAG"/></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/haarikaalla/MigrationGuard">MigrationGuard</a></h3>
-<p>PostgreSQL migration checks combining SQL analysis, shadow-database replay, and policy-based pull-request gates.</p>
-<p><img src="https://img.shields.io/badge/Python-C9E4DE?style=flat-square&logoColor=333333" alt="Python"/>
-<img src="https://img.shields.io/badge/PostgreSQL-C6DEF1?style=flat-square&logoColor=333333" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/CI%2FCD-FAEDCB?style=flat-square&logoColor=333333" alt="CI/CD"/></p>
-</td>
+<td width="50%" valign="top"><a href="https://github.com/haarikaalla/knowledge-graph-incident-investigator"><img src="assets/lavender-editorial/threat-graph-rag.svg" width="100%" alt="Threat Graph RAG: Specialist agents combining a shared knowledge graph and incident retrieval. Stack: Ollama, NetworkX, RAG" /></a></td>
+<td width="50%" valign="top"><a href="https://github.com/haarikaalla/MigrationGuard"><img src="assets/lavender-editorial/migrationguard.svg" width="100%" alt="MigrationGuard: SQL migration analysis, shadow-database replay, and policy-based pull-request checks. Stack: Python, PostgreSQL, CI/CD" /></a></td>
 </tr>
 </table>
 
@@ -212,12 +188,12 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=haarikaalla&show_icons=true&hide_rank=true&theme=cobalt2&count_private=true&hide_border=true&bg_color=00000000" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=haarikaalla&show_icons=true&hide_rank=true&title_color=79629E&text_color=665E73&icon_color=B39DDB&count_private=true&hide_border=true&bg_color=F8F5FC" height="165"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=haarikaalla&theme=pastel&hide_border=true&background=00000000" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haarikaalla&layout=compact&theme=cobalt2&hide_border=true&bg_color=00000000" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haarikaalla&layout=compact&title_color=79629E&text_color=665E73&icon_color=B39DDB&hide_border=true&bg_color=F8F5FC" height="165"/>
 </p>
 
 ---
