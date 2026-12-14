@@ -2,18 +2,12 @@
 
 <img src="assets/lavender-editorial/header.svg" width="100%" alt="Hi, I’m Haarika Alla. Building thoughtful software and practical solutions." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=B39DDB&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer;Full-Stack+Software+Engineer;MLOps+%7C+LLMOps+Engineer;Cloud+%26+Backend+Developer;Building+End-to-End+AI+Products" alt="Typing SVG" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=2600&amp;pause=1600&amp;color=79629E&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=42&amp;lines=Software+Engineer;Full-Stack+Developer;Cloud+%26+Backend+Developer;AI%2FML+Engineer;MLOps+%7C+LLMOps+Engineer" width="480" alt="Software Engineer · Full-Stack Developer · Cloud and Backend Developer · AI/ML Engineer · MLOps and LLMOps Engineer" />
+</p>
 
-<p>
-  <a href="https://www.linkedin.com/in/haarika-alla-791880288" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-CDB4F6?style=for-the-badge&logo=linkedin&logoColor=333333" />
-  </a>
-  <a href="https://scholar.google.com/citations?user=0CydJbcAAAAJ&hl=en" target="_blank">
-    <img src="https://img.shields.io/badge/Google%20Scholar-AEE1F9?style=for-the-badge&logo=googlescholar&logoColor=333333" />
-  </a>
-  <a href="https://github.com/haarikaalla" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-F6C6D9?style=for-the-badge&logo=github&logoColor=333333" />
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/haarika-alla-791880288"><img src="https://img.shields.io/badge/LinkedIn-CDB4F6?style=for-the-badge&amp;logo=linkedin&amp;logoColor=333333" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://scholar.google.com/citations?user=0CydJbcAAAAJ&amp;hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-AEE1F9?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=333333" alt="Google Scholar" /></a>&nbsp;&nbsp;<a href="https://github.com/haarikaalla"><img src="https://img.shields.io/badge/GitHub-F6C6D9?style=for-the-badge&amp;logo=github&amp;logoColor=333333" alt="GitHub" /></a>
 </p>
 
 </div>
